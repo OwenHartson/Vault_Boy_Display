@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Vault_Boy_Display/Vault_Boy_Display.vcxproj" Id="8e99b619-487a-4edd-b116-101482edfe4e" />
+</Solution>
